@@ -1,0 +1,18 @@
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+python-dateutil>=2.8.2
+
+# Testing
+pytest>=7.4.0
+
+# Optional: For advanced FinBERT sentiment analysis
+# Uncomment these lines to enable FinBERT model:
+# transformers>=4.30.0
+# torch>=2.0.0
+
+# Optional: For Jupyter notebook support
+# jupyter>=1.0.0
+# notebook>=7.0.0
+# matplotlib>=3.7.0
